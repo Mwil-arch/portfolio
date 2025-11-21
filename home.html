@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="John Doe's Personal Portfolio"/>
+  <title>Home | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="images/favi.ico.zip" type="image/x-icon"/>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <div>My Portfolio</div>
+        <div id="topTime" class="top-time" aria-live="polite"></div>
+      </div>
+      <ul class="nav-links">
+        <li><a href="home.html" class="active">Home</a></li>
+        <li class="dropdown">
+          <a href="#" class="dropbtn">Academic Results ▾</a>
+          <div class="dropdown-content">
+            <a href="year1.html">Year 1 Results</a>
+            <a href="year2.html">Year 2 Results</a>
+            <a href="year3.html">Year 3 Results</a>
+            <a href="year4.html">Year 4 Results</a>
+          </div>
+        </li>
+        <li><a href="page1.html">Hobbies</a></li>
+        <li><a href="page2.html">Career Goals</a></li>
+        <li><a href="#" id="logoutLink" class="logout">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="home-main">
+    <!-- Profile Section (moved above slideshow) -->
+    <section class="profile-section">
+      <img src="images/profile.jpg.JPG" alt="Profile" class="profile-img"/>
+      <div>
+        <h2>Mwila Gift</h2>
+        <p class="bio">
+          I am a dedicated and ambitious student currently pursuing a degree in Information Systems and Technology at the University of Lusaka. Passionate about innovation and problem-solving, I enjoy exploring how technology can be applied to improve everyday life and create meaningful solutions. Beyond academics, I value continuous learning, teamwork, and creativity, which drive me to grow both personally and professionally. My goal is to become a skilled IT professional who contributes to building smarter systems and empowering communities through technology..
+        </p>
+      </div>
+    </section>
+
+    <!-- Slideshow (photos/animation below profile) -->
+    <div class="slideshow-container">
+      <div class="slides fade">
+        <img src="images/DNJQ5997.WEBP" alt="Slide 1">
+      </div>
+      <div class="slides fade">
+        <img src="images/FOVP8139.WEBP" alt="Slide 2">
+      </div>
+      <div class="slides fade">
+        <img src="images/HYCA4694.WEBP" alt="Slide 3">
+      </div>
+      <div class="slides fade">
+        <img src="images/ILOQ7626.WEBP" alt="Slide 4">
+      </div>
+      <div class="slides fade">
+        <img src="images/XGPG5267.WEBP" alt="Slide 5">
+      </div>
+
+      <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+      <a class="next" onclick="plusSlides(1)">&#10095;</a>
+
+      <div class="dots">
+        <span class="dot" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+        <span class="dot" onclick="currentSlide(3)"></span>
+        <span class="dot" onclick="currentSlide(4)"></span>
+        <span class="dot" onclick="currentSlide(5)"></span>
+      </div>
+    </div>
+
+    <!-- Tutorial Video -->
+    <section class="video-section">
+      <h3>How to Use This Website</h3>
+      <video controls poster="assets/images/profile.jpg">
+        <source src="images/web.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 mwila. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
