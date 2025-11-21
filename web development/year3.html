@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>Year 3 Results</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<header>
+		<nav class="navbar">
+			<div class="logo">My Portfolio</div>
+			<ul class="nav-links">
+				<li><a href="home.html">Home</a></li>
+				<li class="dropdown">
+					<a href="#" class="dropbtn">Academic Results ▾</a>
+					<div class="dropdown-content">
+						<a href="year1.html">Year 1</a>
+						<a href="year2.html">Year 2</a>
+						<a href="year3.html" class="active">Year 3</a>
+						<a href="year4.html">Year 4</a>
+					</div>
+				</li>
+				<li><a href="page1.html">Hobbies</a></li>
+				<li><a href="page2.html">Career Goals</a></li>
+				<li><a href="#" id="logoutLink" class="logout">Logout</a></li>
+			</ul>
+		</nav>
+	</header>
+
+	<main class="content">
+		<h1>Year 3 Results</h1>
+		<div class="accordion">
+			<button class="acc-btn" aria-expanded="false">Semester 1</button>
+			<div class="acc-panel">
+				<table class="results-table">
+					<thead><tr><th>Course</th><th>Grade</th></tr></thead>
+					<tbody>
+								<tr><td>BIG DATA AND DATA WAREHOUSING</td><td>Not graded</td></tr>
+								<tr><td>BUSINESS WEB APPLICATION</td><td>Not graded</td></tr>
+								<tr><td>BUSINESS SYSTEMS ANALYSIS</td><td>Not graded</td></tr>
+								<tr><td>RESEARCH METHODS</td><td>Not graded</td></tr>
+								<tr><td>BUSINESS SYSTEMS ANALYSIS AND DESIGN</td><td>Not graded</td></tr>
+					</tbody>
+				</table>
+			</div>
+
+			<button class="acc-btn" aria-expanded="false">Semester 2</button>
+			<div class="acc-panel">
+				<table class="results-table">
+					<thead><tr><th>Course</th><th>Grade</th></tr></thead>
+					<tbody>
+						<tr><td>Machine Learning</td><td>Not graded</td></tr>
+						<tr><td>Advanced Databases</td><td>Not graded</td></tr>
+						<tr><td>Project I</td><td>Not graded</td></tr>
+					</tbody>
+				</table>
+			</div>
+		</div>
+
+		<button onclick="location.href='home.html'" class="back-btn">← Back to Home</button>
+	</main>
+
+	<footer>&copy; 2025 mwila. All rights reserved.</footer>
+
+	<script src="script.js"></script>
+</body>
+</html>

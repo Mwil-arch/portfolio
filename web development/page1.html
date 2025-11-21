@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hobbies</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="images/favicon.ico"/>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">MyPortfolio</div>
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li class="dropdown">
+          <a href="#" class="dropbtn">Academic Results ▾</a>
+          <div class="dropdown-content">
+            <a href="year1.html">Year 1</a>
+            <a href="year2.html">Year 2</a>
+            <a href="year3.html">Year 3</a>
+            <a href="year4.html">Year 4</a>
+          </div>
+        </li>
+        <li><a href="page1.html" class="active">Hobbies</a></li>
+        <li><a href="page2.html">Career Goals</a></li>
+        <li><a href="#" id="logoutLink" class="logout">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="content">
+    <h1>My Hobbies</h1>
+
+    <h2>Rugby</h2>
+    <p>
+      I took up rugby after completing Grade 12 and began my playing career in 2017. I have played for the
+      Zambia Air Force–sponsored side, <strong>Red Arrows</strong>, and have also represented the national team.
+      Rugby has taught me discipline, teamwork, and resilience on and off the field.
+    </p>
+
+    <div class="gallery" id="rugbyGallery">
+      <img src="images/image1.jpg.JPG" alt="Rugby 1" data-index="0" class="thumb" data-full="images/image1.jpg.JPG"/>
+      <img src="images/image2.jpg.JPG" alt="Rugby 2" data-index="1" class="thumb" data-full="images/image2.jpg.JPG"/>
+      <img src="images/image4.jpg.JPG" alt="Rugby 3" data-index="2" class="thumb" data-full="images/image4.jpg.JPG"/>
+    </div>
+
+    <!-- lightbox overlay -->
+    <div id="lightbox" class="lightbox" aria-hidden="true">
+      <button class="close" aria-label="Close">✕</button>
+      <button class="nav prev" aria-label="Previous">‹</button>
+      <img src="" alt="Expanded view" id="lightboxImg"/>
+      <button class="nav next" aria-label="Next">›</button>
+    </div>
+
+    <h2>Swimming</h2>
+    <p>
+      Swimming is one of my favorite hobbies because it combines fitness, relaxation, and discipline. I enjoy spending time in the water to build endurance, improve strength, and clear my mind after a busy day. It complements my rugby training by enhancing cardiovascular stamina and aiding recovery, while also giving me a peaceful space to recharge. Whether it’s practicing strokes or simply enjoying the calm of the pool, swimming keeps me balanced and motivated
+    </p>
+
+    <img src="images/image5.jpg.JPG" alt="Swimming" class="page-img small-photo" data-full="images/image5.jpg.JPG"/>
+
+  </main>
+
+  <footer><a href="home.html">← Back</a></footer>
+</body>
+</html>
